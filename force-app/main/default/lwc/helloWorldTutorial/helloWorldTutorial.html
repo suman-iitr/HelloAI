@@ -1,0 +1,385 @@
+<!--
+    HelloWorld Tutorial Component Template
+    Author: JZ
+    Date: 2025-12-31
+    Description: Comprehensive UI demonstrating LWC capabilities using SLDS styling
+-->
+
+<template>
+    <!-- Main Container Card -->
+    <lightning-card title={cardTitle} icon-name="custom:custom19">
+
+        <!-- Loading Spinner -->
+        <template if:true={isLoading}>
+            <lightning-spinner alternative-text="Loading..." variant="brand"></lightning-spinner>
+        </template>
+
+        <!-- Error Display -->
+        <template if:true={hasError}>
+            <div class="slds-m-around_medium">
+                <div class="slds-notify slds-notify_alert slds-alert_error" role="alert">
+                    <span class="slds-assistive-text">Error</span>
+                    <h2>Error occurred. Check console for details.</h2>
+                </div>
+            </div>
+        </template>
+
+        <!-- Tab Set for Organized Content -->
+        <lightning-tabset>
+
+            <!-- ========== TAB 1: BASICS ========== -->
+            <lightning-tab label="Basics" icon-name="utility:home">
+                <div class="slds-m-around_medium">
+
+                    <!-- Section 1: Greeting and Properties -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            1. Property Decorators & Computed Properties
+                        </h3>
+                        <p class="slds-m-bottom_small">
+                            <strong>Static Greeting:</strong> {greeting}
+                        </p>
+                        <p class="slds-m-bottom_small">
+                            <strong>Computed Greeting:</strong> {formattedGreeting}
+                        </p>
+                        <p class="slds-m-bottom_small">
+                            <strong>Current Date:</strong> {currentDate}
+                        </p>
+                        <template if:true={recordId}>
+                            <p class="slds-m-bottom_small">
+                                <strong>Record ID:</strong> {recordId}
+                            </p>
+                        </template>
+                    </div>
+
+                    <!-- Section 2: Data Binding -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            2. Two-Way Data Binding
+                        </h3>
+                        <div class="slds-grid slds-wrap slds-gutters">
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                <lightning-input
+                                    label="Enter Your Name"
+                                    value={userName}
+                                    onchange={handleNameChange}
+                                    placeholder="Type your name here">
+                                </lightning-input>
+                            </div>
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                <lightning-input
+                                    type="email"
+                                    label="Enter Your Email"
+                                    value={userEmail}
+                                    onchange={handleEmailChange}
+                                    placeholder="your.email@example.com">
+                                </lightning-input>
+                            </div>
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                <lightning-input
+                                    type="date"
+                                    label="Select Date"
+                                    value={selectedDate}
+                                    onchange={handleDateChange}>
+                                </lightning-input>
+                            </div>
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                <lightning-input
+                                    type="checkbox"
+                                    label="Enable Advanced Features"
+                                    checked={isChecked}
+                                    onchange={handleCheckboxChange}>
+                                </lightning-input>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 3: Picklist & Conditional Styling -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            3. Combobox & Conditional Styling
+                        </h3>
+                        <lightning-combobox
+                            label="Select Your Favorite Color"
+                            value={selectedColor}
+                            options={colorOptions}
+                            onchange={handleColorChange}
+                            class="slds-m-bottom_small">
+                        </lightning-combobox>
+                        <div class={selectedColorClass}></div>
+                        <p class="slds-m-top_small">
+                            <strong>Selected Color:</strong> {selectedColor}
+                        </p>
+                    </div>
+
+                    <!-- Section 4: Event Handling -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            4. Event Handling & Button Actions
+                        </h3>
+                        <p class="slds-m-bottom_small">
+                            <strong>{counterMessage}</strong>
+                        </p>
+                        <div class="slds-button-group" role="group">
+                            <lightning-button
+                                variant="brand"
+                                label="Increment Counter"
+                                onclick={handleCounterIncrement}
+                                icon-name="utility:add">
+                            </lightning-button>
+                            <lightning-button
+                                variant="neutral"
+                                label="Reset Counter"
+                                onclick={handleCounterReset}
+                                icon-name="utility:refresh">
+                            </lightning-button>
+                        </div>
+                    </div>
+
+                </div>
+            </lightning-tab>
+
+            <!-- ========== TAB 2: RENDERING ========== -->
+            <lightning-tab label="Rendering" icon-name="utility:list">
+                <div class="slds-m-around_medium">
+
+                    <!-- Section 5: Conditional Rendering -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            5. Conditional Rendering (if:true / if:false)
+                        </h3>
+                        <lightning-button
+                            variant="brand"
+                            label={toggleSectionLabel}
+                            onclick={handleToggleSection}
+                            icon-name="utility:toggle_panel_left"
+                            class="slds-m-bottom_small">
+                        </lightning-button>
+
+                        <template if:true={showSection}>
+                            <div class="slds-box slds-theme_shade slds-m-top_small">
+                                <p class="slds-text-color_success">
+                                    This section is visible! This demonstrates conditional rendering using if:true directive.
+                                </p>
+                            </div>
+                        </template>
+
+                        <template if:false={showSection}>
+                            <div class="slds-box slds-theme_inverse slds-m-top_small">
+                                <p class="slds-text-color_inverse">
+                                    This appears when section is hidden! This demonstrates if:false directive.
+                                </p>
+                            </div>
+                        </template>
+                    </div>
+
+                    <!-- Section 6: List Rendering -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            6. List Rendering (for:each)
+                        </h3>
+                        <p class="slds-m-bottom_small">
+                            Salesforce Development Technologies:
+                        </p>
+                        <ul class="slds-list_dotted">
+                            <template for:each={items} for:item="item">
+                                <li key={item.id} class="slds-m-bottom_x-small">
+                                    <strong>{item.name}:</strong> {item.description}
+                                </li>
+                            </template>
+                        </ul>
+                        <lightning-button
+                            variant="neutral"
+                            label="Demo Array Methods"
+                            onclick={handleArrayDemo}
+                            icon-name="utility:database"
+                            class="slds-m-top_small">
+                        </lightning-button>
+                    </div>
+
+                </div>
+            </lightning-tab>
+
+            <!-- ========== TAB 3: APEX INTEGRATION ========== -->
+            <lightning-tab label="Apex Integration" icon-name="utility:apex">
+                <div class="slds-m-around_medium">
+
+                    <!-- Section 7: Wire Service -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            7. Wire Service (@wire decorator)
+                        </h3>
+                        <template if:true={userInfo}>
+                            <div class="slds-box slds-theme_shade">
+                                <p><strong>User Name:</strong> {userInfo.Name}</p>
+                                <p><strong>Email:</strong> {userInfo.Email}</p>
+                                <p><strong>Username:</strong> {userInfo.Username}</p>
+                            </div>
+                        </template>
+                        <template if:false={userInfo}>
+                            <p class="slds-text-color_weak">
+                                User information loaded via @wire decorator...
+                            </p>
+                        </template>
+                    </div>
+
+                    <!-- Section 8: Imperative Apex -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            8. Imperative Apex Calls
+                        </h3>
+                        <div class="slds-button-group slds-m-bottom_small" role="group">
+                            <lightning-button
+                                variant="brand"
+                                label="Load Accounts"
+                                onclick={handleLoadAccounts}
+                                icon-name="utility:refresh">
+                            </lightning-button>
+                            <lightning-button
+                                variant="success"
+                                label="Create Test Account"
+                                onclick={handleCreateAccount}
+                                icon-name="utility:add"
+                                disabled={isLoading}>
+                            </lightning-button>
+                        </div>
+                        <p class="slds-text-body_small slds-text-color_weak">
+                            Note: Enter a name in the "Basics" tab, then click "Create Test Account"
+                        </p>
+                    </div>
+
+                    <!-- Section 9: DataTable -->
+                    <div class="slds-box slds-theme_default">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            9. Lightning DataTable
+                        </h3>
+                        <template if:true={hasTableData}>
+                            <lightning-datatable
+                                key-field="Id"
+                                data={tableData}
+                                columns={columns}
+                                hide-checkbox-column>
+                            </lightning-datatable>
+                        </template>
+                        <template if:false={hasTableData}>
+                            <p class="slds-text-align_center slds-text-color_weak slds-p-around_medium">
+                                No data to display. Click "Load Accounts" to fetch data.
+                            </p>
+                        </template>
+                    </div>
+
+                </div>
+            </lightning-tab>
+
+            <!-- ========== TAB 4: ADVANCED ========== -->
+            <lightning-tab label="Advanced" icon-name="utility:advanced_function">
+                <div class="slds-m-around_medium">
+
+                    <!-- Section 10: Navigation -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            10. Navigation (NavigationMixin)
+                        </h3>
+                        <div class="slds-button-group" role="group">
+                            <lightning-button
+                                variant="brand"
+                                label="Navigate to Home"
+                                onclick={handleNavigateToHome}
+                                icon-name="utility:home">
+                            </lightning-button>
+                            <lightning-button
+                                variant="brand"
+                                label="View Accounts"
+                                onclick={handleNavigateToAccounts}
+                                icon-name="utility:list">
+                            </lightning-button>
+                            <lightning-button
+                                variant="success"
+                                label="New Account"
+                                onclick={handleNavigateToNewAccount}
+                                icon-name="utility:add">
+                            </lightning-button>
+                        </div>
+                    </div>
+
+                    <!-- Section 11: Custom Events -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            11. Custom Events
+                        </h3>
+                        <lightning-button
+                            variant="brand"
+                            label="Dispatch Custom Event"
+                            onclick={handleDispatchCustomEvent}
+                            icon-name="utility:broadcast">
+                        </lightning-button>
+                        <p class="slds-m-top_small slds-text-body_small slds-text-color_weak">
+                            Dispatches a custom event that parent components can listen to.
+                            Check browser console for details.
+                        </p>
+                    </div>
+
+                    <!-- Section 12: Lifecycle Hooks -->
+                    <div class="slds-box slds-theme_default slds-m-bottom_medium">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            12. Lifecycle Hooks
+                        </h3>
+                        <p class="slds-m-bottom_x-small">
+                            This component demonstrates all major lifecycle hooks:
+                        </p>
+                        <ul class="slds-list_dotted">
+                            <li><strong>constructor():</strong> Component instance created</li>
+                            <li><strong>connectedCallback():</strong> Inserted into DOM</li>
+                            <li><strong>renderedCallback():</strong> After every render</li>
+                            <li><strong>disconnectedCallback():</strong> Removed from DOM</li>
+                        </ul>
+                        <p class="slds-m-top_small slds-text-body_small slds-text-color_weak">
+                            Check browser console to see lifecycle hooks in action.
+                        </p>
+                    </div>
+
+                    <!-- Section 13: Features Summary -->
+                    <div class="slds-box slds-theme_info">
+                        <h3 class="slds-text-heading_small slds-m-bottom_small">
+                            Features Demonstrated
+                        </h3>
+                        <div class="slds-grid slds-wrap">
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                <ul class="slds-list_dotted">
+                                    <li>@api, @track, @wire decorators</li>
+                                    <li>Two-way data binding</li>
+                                    <li>Computed properties (getters)</li>
+                                    <li>Event handling</li>
+                                    <li>Conditional rendering</li>
+                                    <li>List rendering (for:each)</li>
+                                    <li>Custom events</li>
+                                </ul>
+                            </div>
+                            <div class="slds-col slds-size_1-of-1 slds-medium-size_1-of-2">
+                                <ul class="slds-list_dotted">
+                                    <li>Lifecycle hooks</li>
+                                    <li>Imperative Apex calls</li>
+                                    <li>Wire service</li>
+                                    <li>Navigation</li>
+                                    <li>Toast notifications</li>
+                                    <li>Lightning base components</li>
+                                    <li>SLDS styling</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </lightning-tab>
+
+        </lightning-tabset>
+
+        <!-- Footer -->
+        <div slot="footer" class="slds-text-align_center">
+            <p class="slds-text-body_small slds-text-color_weak">
+                LWC Tutorial Component - Created by JZ
+            </p>
+        </div>
+
+    </lightning-card>
+</template>

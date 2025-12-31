@@ -1,0 +1,32 @@
+/**
+ * HelloWorld Tutorial Component Styles
+ * Author: JZ
+ * Date: 2025-12-31
+ * Description: Minimal custom CSS using SLDS tokens
+ */
+
+/* Color box demonstration for conditional styling */
+.color-box {
+    width: 100%;
+    height: 60px;
+    border-radius: var(--lwc-borderRadiusMedium, 0.25rem);
+    border: 1px solid var(--lwc-colorBorder, #c9c9c9);
+    margin-top: var(--lwc-spacingSmall, 0.75rem);
+    transition: background-color 0.3s ease;
+}
+
+.color-red {
+    background-color: #e74c3c;
+}
+
+.color-blue {
+    background-color: #3498db;
+}
+
+.color-green {
+    background-color: #2ecc71;
+}
+
+.color-yellow {
+    background-color: #f1c40f;
+}

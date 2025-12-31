@@ -1,6 +1,94 @@
-# Salesforce DX Project: Next Steps
+# Agent Force POC - Salesforce Project
 
-Now that you’ve created a Salesforce DX project, what’s next? Here are some documentation resources to get you started.
+A Salesforce application demonstrating Lightning Web Components (LWC), Apex, and Agent Force capabilities.
+
+## Project Overview
+
+This project contains Lightning Web Components and Apex classes showcasing various Salesforce development patterns and best practices.
+
+## Components
+
+### HelloWorld Tutorial Component
+
+**Location**: `force-app/main/default/lwc/helloWorldTutorial/`
+
+A comprehensive tutorial component demonstrating 15+ LWC capabilities including:
+- Property decorators (@api, @wire)
+- Reactive properties and computed properties
+- Two-way data binding
+- Event handling (standard and custom)
+- Conditional and list rendering
+- Lifecycle hooks
+- Apex integration (wire and imperative)
+- Navigation patterns
+- Lightning base components (datatable, combobox, cards, tabs, etc.)
+- Error handling and toast notifications
+- SLDS styling
+
+**Usage**: Add to Home Page, App Page, or Record Page via Lightning App Builder.
+
+### Apex Controller
+
+**Location**: `force-app/main/default/classes/HelloWorldController.cls`
+
+Backend controller providing:
+- Account data retrieval (cacheable)
+- Account creation and updates
+- User information access
+- Bulk operations
+- Comprehensive error handling
+
+## Getting Started
+
+### Prerequisites
+
+- Salesforce CLI installed
+- VS Code with Salesforce Extension Pack
+- Access to Salesforce org
+
+### Deploy to Org
+
+```bash
+# Authorize org
+sf org login web --alias agentforcepoc
+
+# Deploy all metadata
+sf project deploy start --source-dir force-app --target-org agentforcepoc
+
+# Or deploy specific component
+sf project deploy start --source-dir force-app/main/default/lwc/helloWorldTutorial --target-org agentforcepoc
+```
+
+### Add Component to Page
+
+1. Open your Salesforce org
+2. Navigate to Setup > Lightning App Builder
+3. Edit or create a Home Page or App Page
+4. Find "helloWorldTutorial" in the custom components section
+5. Drag and drop onto the page
+6. Save and activate
+
+## Project Structure
+
+```
+force-app/
+└── main/
+    └── default/
+        ├── lwc/                    # Lightning Web Components
+        │   ├── helloWorld/
+        │   └── helloWorldTutorial/
+        ├── classes/                # Apex Classes
+        │   └── HelloWorldController.cls
+        └── [other metadata]
+```
+
+## Documentation
+
+Comprehensive documentation is available in the `.agent/` folder:
+
+- **[.agent/README.md](.agent/README.md)** - Documentation index
+- **[.agent/System/](.agent/System/)** - Architecture and system docs
+- **[.agent/SOP/](.agent/SOP/)** - Best practices and procedures
 
 ## How Do You Plan to Deploy Your Changes?
 
