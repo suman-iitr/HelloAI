@@ -60,23 +60,31 @@ Add the helloWorldTutorial LWC component to a Sales app home page to make it eas
 
 **Completed**: 2025-12-31
 
-**Created**:
-- `SalesAppHomePage.flexipage-meta.xml` - New FlexiPage for Sales app
+**Initial Approach**:
+- Created `SalesAppHomePage.flexipage-meta.xml` - New FlexiPage for Sales app
+- Deployed successfully (Deploy ID: 0Afg5000001tqi9CAA)
+- However, user could not access the new page (likely due to app assignment/activation)
+
+**Final Solution**:
+- Updated existing `AgentForceHomePage.flexipage` to include helloWorldTutorial component
+- Added helloWorldTutorial as second component alongside existing helloWorld component
 
 **Configuration**:
 - Type: AppPage (Home Page)
 - Template: flexipage:defaultAppHomeTemplate
-- Component: helloWorldTutorial with configurable title
+- Components:
+  1. helloWorld - Basic hello world component
+  2. helloWorldTutorial - Comprehensive tutorial with configurable title
 - Title: "LWC Tutorial: Hello World Advanced"
 
 **Deployment**:
 - Status: Succeeded
-- Deploy ID: 0Afg5000001tqi9CAA
+- Deploy ID: 0Afg5000001trMTCAY
 - Components Deployed: 1/1 (100%)
 - Target Org: agentforcepoc
 
 **Usage**:
-Users can now access the comprehensive LWC tutorial component on the Sales App Home Page, which demonstrates 15+ LWC capabilities.
+Users can now access both LWC components on the Agent Force Home Page, which demonstrates 15+ LWC capabilities through the tutorial component.
 
 ## Related Documentation
 - [Project Structure](../System/project_structure.md)

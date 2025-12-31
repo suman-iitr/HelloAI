@@ -135,7 +135,14 @@
 - `.agent/Prompts.md` - This entry
 
 **Result**:
-Sales App Home Page is now live in the org with the comprehensive helloWorldTutorial component, providing Sales users access to all LWC tutorial features.
+- Initially created SalesAppHomePage.flexipage-meta.xml with helloWorldTutorial component
+- User reported not being able to see the component (likely app assignment/activation issue)
+- Solution: Updated existing AgentForceHomePage.flexipage to include both helloWorld and helloWorldTutorial components
+- Final deployment (Deploy ID: 0Afg5000001trMTCAY) succeeded
+- Agent Force Home Page now displays both components and is immediately accessible to users
+
+**Lesson Learned**:
+When adding components to home pages, consider updating existing activated pages rather than creating new FlexiPages that may require additional app configuration.
 
 ---
 

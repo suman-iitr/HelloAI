@@ -7,6 +7,16 @@
                 <identifier>c_helloWorld</identifier>
             </componentInstance>
         </itemInstances>
+        <itemInstances>
+            <componentInstance>
+                <componentInstanceProperties>
+                    <name>cardTitle</name>
+                    <value>LWC Tutorial: Hello World Advanced</value>
+                </componentInstanceProperties>
+                <componentName>helloWorldTutorial</componentName>
+                <identifier>c_helloWorldTutorial</identifier>
+            </componentInstance>
+        </itemInstances>
         <name>main</name>
         <type>Region</type>
     </flexiPageRegions>
