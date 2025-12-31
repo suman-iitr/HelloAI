@@ -61,6 +61,56 @@
 
 ---
 
+## 2025-12-31 (Evening)
+
+### Request: Update Documentation
+
+**Primary Ask**: Perform a deep scan of the codebase and update all documentation to ensure it's comprehensive, accurate, and follows the .agent documentation structure with table of contents and related docs sections.
+
+**Requirements**:
+- Add table of contents to all documentation files
+- Add "Related Documentation" sections
+- Add navigation links back to README.md
+- Create database schema documentation
+- Organize documentation with proper headers and structure
+- Update README.md with comprehensive index and tables
+- Ensure no overlap between documentation files
+
+**Implementation**:
+- Created `database_schema.md` documenting Salesforce objects and data access patterns
+- Added table of contents to all System and SOP documents
+- Added "Related Documentation" sections to all docs
+- Added navigation links (back to index) to all documents
+- Completely restructured README.md with:
+  - Table of contents
+  - Getting started by role (Frontend/Backend/Full Stack)
+  - Comprehensive tables for all documentation
+  - Tech stack details
+  - Component inventory
+  - Contributing guidelines
+  - External resources
+- Separated external resources from related documentation
+- All documents now have consistent structure
+
+**Documentation Updated**:
+- `.agent/README.md` - Complete restructure with tables and TOC
+- `.agent/System/database_schema.md` - NEW: Data model documentation
+- `.agent/System/project_structure.md` - Added TOC and related docs
+- `.agent/System/lwc_architecture.md` - Added TOC and related docs
+- `.agent/System/apex_controllers.md` - Added TOC and related docs
+- `.agent/SOP/creating_lwc_components.md` - Added TOC and related docs
+- `.agent/SOP/apex_best_practices.md` - Added TOC and related docs
+- `.agent/Prompts.md` - This entry
+
+**Documentation Structure**:
+- All docs have "Related Documentation" section at top
+- All docs have table of contents
+- All docs have navigation back to README.md
+- External resources separated from internal docs
+- Clear hierarchy and organization
+
+---
+
 ## Template for Future Entries
 
 ```markdown

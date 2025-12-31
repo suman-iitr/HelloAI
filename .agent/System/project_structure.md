@@ -4,6 +4,27 @@
 **Date**: 2025-12-31
 **Last Updated**: 2025-12-31
 
+[← Back to Documentation Index](../README.md)
+
+## Related Documentation
+- [LWC Architecture](./lwc_architecture.md) - Frontend component architecture
+- [Apex Controllers](./apex_controllers.md) - Backend controller patterns
+- [Database Schema](./database_schema.md) - Salesforce objects and fields
+- [Creating LWC Components](../SOP/creating_lwc_components.md) - Component creation guide
+
+---
+
+## Table of Contents
+1. [Overview](#overview)
+2. [Directory Structure](#directory-structure)
+3. [Key Directories](#key-directories)
+4. [Salesforce DX Configuration](#salesforce-dx-configuration)
+5. [Naming Conventions](#naming-conventions)
+6. [Deployment](#deployment)
+7. [Version Control](#version-control)
+
+---
+
 ## Overview
 
 This document describes the structure and organization of the Agent Force POC Salesforce project.
@@ -135,9 +156,6 @@ The project uses Git for version control with the following key files:
 - `.gitignore`: Excludes build artifacts, logs, and local config
 - `.forceignore`: Excludes metadata from Salesforce deployments
 
-## Related Documentation
+---
 
-- [LWC Architecture](./lwc_architecture.md)
-- [Apex Controllers](./apex_controllers.md)
-- [Creating LWC Components](../SOP/creating_lwc_components.md)
-- [Main README](../../README.md)
+[← Back to Documentation Index](../README.md)

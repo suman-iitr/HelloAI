@@ -4,6 +4,33 @@
 **Date**: 2025-12-31
 **Last Updated**: 2025-12-31
 
+[← Back to Documentation Index](../README.md)
+
+## Related Documentation
+- [Apex Controllers](./apex_controllers.md) - Backend integration
+- [Project Structure](./project_structure.md) - Project organization
+- [Database Schema](./database_schema.md) - Data model
+- [Creating LWC Components](../SOP/creating_lwc_components.md) - Step-by-step guide
+
+---
+
+## Table of Contents
+1. [Overview](#overview)
+2. [Component Structure](#component-structure)
+3. [Core Concepts](#core-concepts)
+4. [Lifecycle Hooks](#lifecycle-hooks)
+5. [Template Patterns](#template-patterns)
+6. [Event Handling](#event-handling)
+7. [Apex Integration](#apex-integration)
+8. [Navigation](#navigation)
+9. [Styling with SLDS](#styling-with-slds)
+10. [Component Communication](#component-communication)
+11. [Error Handling](#error-handling)
+12. [Best Practices](#best-practices)
+13. [Components in This Project](#components-in-this-project)
+
+---
+
 ## Overview
 
 This document describes the Lightning Web Component (LWC) architecture, patterns, and best practices used in this project.
@@ -415,9 +442,11 @@ A comprehensive tutorial component demonstrating:
 - `helloWorldTutorial.css` - Minimal custom styles
 - `helloWorldTutorial.js-meta.xml` - Metadata configuration
 
-## Related Documentation
+---
 
-- [Apex Controllers](./apex_controllers.md)
-- [Creating LWC Components SOP](../SOP/creating_lwc_components.md)
-- [Project Structure](./project_structure.md)
-- [LWC Dev Guide](https://developer.salesforce.com/docs/component-library/documentation/en/lwc)
+[← Back to Documentation Index](../README.md)
+
+## External Resources
+- [LWC Developer Guide](https://developer.salesforce.com/docs/component-library/documentation/en/lwc)
+- [LWC Component Library](https://developer.salesforce.com/docs/component-library/overview/components)
+- [SLDS Design System](https://www.lightningdesignsystem.com/)

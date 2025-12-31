@@ -4,6 +4,26 @@
 **Date**: 2025-12-31
 **Last Updated**: 2025-12-31
 
+[← Back to Documentation Index](../README.md)
+
+## Related Documentation
+- [LWC Architecture](../System/lwc_architecture.md) - Architecture patterns and concepts
+- [Apex Controllers](../System/apex_controllers.md) - Backend integration
+- [Apex Best Practices](./apex_best_practices.md) - Apex coding standards
+- [Project Structure](../System/project_structure.md) - Project organization
+
+---
+
+## Table of Contents
+1. [Overview](#overview)
+2. [Prerequisites](#prerequisites)
+3. [Step-by-Step Process](#step-by-step-process)
+4. [Component Checklist](#component-checklist)
+5. [Common Patterns](#common-patterns)
+6. [Troubleshooting](#troubleshooting)
+
+---
+
 ## Overview
 
 This Standard Operating Procedure outlines the steps for creating new Lightning Web Components in this project.
@@ -391,9 +411,11 @@ export default class FormComponent extends LightningElement {
 - Check browser console for error messages
 - Verify import statement matches Apex method name
 
-## Related Documentation
+---
 
-- [LWC Architecture](../System/lwc_architecture.md)
-- [Apex Controllers](../System/apex_controllers.md)
-- [Project Structure](../System/project_structure.md)
+[← Back to Documentation Index](../README.md)
+
+## External Resources
 - [LWC Component Library](https://developer.salesforce.com/docs/component-library/overview/components)
+- [LWC Recipes](https://github.com/trailheadapps/lwc-recipes)
+- [SLDS Component Blueprints](https://www.lightningdesignsystem.com/components/overview/)

@@ -4,6 +4,36 @@
 **Date**: 2025-12-31
 **Last Updated**: 2025-12-31
 
+[← Back to Documentation Index](../README.md)
+
+## Related Documentation
+- [Apex Controllers](../System/apex_controllers.md) - Controller patterns
+- [Database Schema](../System/database_schema.md) - Data model and access
+- [Creating LWC Components](./creating_lwc_components.md) - Frontend integration
+- [Project Structure](../System/project_structure.md) - Project organization
+
+---
+
+## Table of Contents
+1. [Overview](#overview)
+2. [Code Structure](#code-structure)
+3. [Bulkification](#bulkification)
+4. [Governor Limits](#governor-limits)
+5. [LWC Integration](#lwc-integration)
+6. [Error Handling](#error-handling)
+7. [SOQL Best Practices](#soql-best-practices)
+8. [DML Best Practices](#dml-best-practices)
+9. [Collections Best Practices](#collections-best-practices)
+10. [Security Best Practices](#security-best-practices)
+11. [Testing Best Practices](#testing-best-practices)
+12. [Logging and Debugging](#logging-and-debugging)
+13. [Code Comments](#code-comments)
+14. [Naming Conventions](#naming-conventions)
+15. [Performance Optimization](#performance-optimization)
+16. [Checklist for New Apex Code](#checklist-for-new-apex-code)
+
+---
+
 ## Overview
 
 This Standard Operating Procedure outlines best practices for writing Apex code in this project to ensure maintainability, performance, and adherence to Salesforce governor limits.
@@ -547,9 +577,11 @@ Before committing Apex code, verify:
 - [ ] API version set to 64.0
 - [ ] Author set to "JZ"
 
-## Related Documentation
+---
 
-- [Apex Controllers](../System/apex_controllers.md)
-- [LWC Architecture](../System/lwc_architecture.md)
-- [Creating LWC Components](./creating_lwc_components.md)
+[← Back to Documentation Index](../README.md)
+
+## External Resources
 - [Apex Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/)
+- [Apex Best Practices](https://developer.salesforce.com/wiki/apex_code_best_practices)
+- [Trigger and Bulk Request Best Practices](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers_best_practices.htm)

@@ -4,6 +4,31 @@
 **Date**: 2025-12-31
 **Last Updated**: 2025-12-31
 
+[← Back to Documentation Index](../README.md)
+
+## Related Documentation
+- [LWC Architecture](./lwc_architecture.md) - Frontend integration
+- [Database Schema](./database_schema.md) - Data access patterns
+- [Apex Best Practices](../SOP/apex_best_practices.md) - Coding standards
+- [Project Structure](./project_structure.md) - Project organization
+
+---
+
+## Table of Contents
+1. [Overview](#overview)
+2. [Apex Controller Pattern](#apex-controller-pattern)
+3. [@AuraEnabled Decorator](#auraenabled-decorator)
+4. [Error Handling](#error-handling)
+5. [Security Best Practices](#security-best-practices)
+6. [Bulkification](#bulkification)
+7. [LWC Integration Patterns](#lwc-integration-patterns)
+8. [Complex Return Types](#complex-return-types)
+9. [Testing Apex Controllers](#testing-apex-controllers)
+10. [Controllers in This Project](#controllers-in-this-project)
+11. [Best Practices Summary](#best-practices-summary)
+
+---
+
 ## Overview
 
 This document describes Apex controller patterns, LWC integration, and best practices used in this project.
@@ -428,9 +453,11 @@ private class HelloWorldControllerTest {
 9. **Check CRUD/FLS** permissions when appropriate
 10. **Keep methods focused** on single responsibility
 
-## Related Documentation
+---
 
-- [LWC Architecture](./lwc_architecture.md)
-- [Apex Best Practices SOP](../SOP/apex_best_practices.md)
-- [Project Structure](./project_structure.md)
+[← Back to Documentation Index](../README.md)
+
+## External Resources
 - [Apex Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/)
+- [Apex Reference Guide](https://developer.salesforce.com/docs/atlas.en-us.apexref.meta/apexref/)
+- [Governor Limits](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_gov_limits.htm)
