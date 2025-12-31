@@ -62,6 +62,7 @@ Contains Product Requirements Documents (PRDs) and implementation plans for each
 | Document | Description | Status |
 |----------|-------------|--------|
 | [todo_1.md](./Tasks/todo_1.md) | Advanced HelloWorld LWC Tutorial Component | Completed |
+| [todo_2.md](./Tasks/todo_2.md) | Add Components to Sales App Home Page | Completed |
 
 ### 🏗️ System (`./System/`)
 Documents the current state of the system including project structure, tech stack, integration points, database schema, and core functionalities.
@@ -144,6 +145,7 @@ Best practices and step-by-step guides for common development tasks.
 | Page | Location | Purpose |
 |------|----------|---------|
 | **Agent Force Home Page** | `force-app/main/default/flexipages/` | Custom home page with helloWorld component |
+| **Sales App Home Page** | `force-app/main/default/flexipages/` | Sales app home page with helloWorldTutorial component |
 
 ---
 

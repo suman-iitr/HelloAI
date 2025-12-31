@@ -111,6 +111,34 @@
 
 ---
 
+## 2025-12-31 (Late Evening)
+
+### Request: Add Component to Sales App Home Page
+
+**Primary Ask**: Add all the components to the home page of the Sales app.
+
+**Follow-up Requests**:
+- Deploy the code to org
+- Open the org
+
+**Implementation**:
+- Created new FlexiPage `SalesAppHomePage.flexipage-meta.xml`
+- Added helloWorldTutorial component to the page with configurable title
+- Configured as AppPage (Home Page) type
+- Deployed successfully to agentforcepoc org (Deploy ID: 0Afg5000001tqi9CAA)
+- Updated documentation to reflect new FlexiPage
+
+**Files Created/Modified**:
+- `force-app/main/default/flexipages/SalesAppHomePage.flexipage-meta.xml` - NEW
+- `.agent/Tasks/todo_2.md` - NEW: Implementation plan
+- `.agent/README.md` - Updated with new task and FlexiPage
+- `.agent/Prompts.md` - This entry
+
+**Result**:
+Sales App Home Page is now live in the org with the comprehensive helloWorldTutorial component, providing Sales users access to all LWC tutorial features.
+
+---
+
 ## Template for Future Entries
 
 ```markdown
